@@ -1,0 +1,4 @@
+SCREEN_WIDTH = 1200
+SCREEN_HEIGHT = 720
+GAME_NAME = 'Consumo'
+GAME_OVER_TEXT = "GAME OVER\n[R]ejogar\n[S]air"
